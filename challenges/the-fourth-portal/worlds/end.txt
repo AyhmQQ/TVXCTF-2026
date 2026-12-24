@@ -1,0 +1,10 @@
+END BEACON — recovered field notes
+slot | word  | seal
+1    | END   | 3
+1    | VOID  | 7
+2    | NIGHT | 8
+2    | SHULK | 4
+3    | DRAGON| 9
+3    | CHORUS| 5
+4    | RIFT  | 3
+4    | PEARL | 1
