@@ -1,5 +1,7 @@
 <div align="center">
 
+![Minecraft-inspired TVXCTF world banner](assets/tvxctf-banner.png)
+
 # ⛏️ TVXCTF 2026
 ### Explore the worlds. Find the clues. Capture the flag.
 
@@ -14,6 +16,14 @@
 ## 🌍 Welcome, explorer
 
 Travel from a forgotten stronghold library to a mysterious fourth dimension. Each challenge contains its own story, player files, and instructions. No Minecraft installation is required.
+
+<div align="center">
+
+<img src="assets/echo-portal.gif" width="200" alt="Animated glowing Echo portal">
+
+**The portal is open. Choose your next quest.**
+
+</div>
 
 ## 🧭 Challenge select
 
