@@ -1,12 +1,16 @@
-# Steve's Lost Book
+# 📖 Steve's Lost Book
 
-**Event:** TVXCTF 2026  
-**Category:** Encoding  
-**Difficulty:** Easy  
+**TVXCTF 2026** · Encoding · Easy  
 **Flag format:** `TVXCTF{...}`
 
-Steve found a page in a stronghold library, but an Enderman encoded its contents before teleporting away. Recover what the page says.
+> Steve found a page in a stronghold library, but an Enderman encoded its contents before teleporting away. Recover what the page says.
 
-## Files
+## 🧭 Your quest
 
-Open [`encoded_book.txt`](encoded_book.txt) to begin. No Minecraft installation or running service is required.
+Inspect the recovered page and work out what the Enderman left behind.
+
+📜 **Start here:** [encoded_book.txt](encoded_book.txt)
+
+This challenge can be played offline. No Minecraft installation or running service is required.
+
+[← Return to challenge select](../../)
