@@ -1,17 +1,21 @@
 <div align="center">
 
-![Minecraft-inspired TVXCTF world banner](assets/tvxctf-banner.png)
+<img src="assets/banner.svg" width="100%" alt="TVXCTF 2026. Capture the flag! Steve looks across the Overworld, the Nether and the End">
 
 # ⛏️ TVXCTF 2026
 ### Explore the worlds. Find the clues. Capture the flag.
 
 **A Minecraft-inspired collection of challenges from TVXCTF 2026**
 
-[📜 Official competition post](https://www.instagram.com/p/DfufA7xiH0l/) · [🧭 Browse challenges](#-challenge-select) · [🟣 Open the vault](https://tvxctf-fourth-portal-vault.abo-shoq-0090.chatgpt.site)
+<a href="#-challenge-select"><img src="assets/button-browse.svg" width="248" alt="Browse challenges"></a>
+<a href="https://tvxctf-fourth-portal-vault.abo-shoq-0090.chatgpt.site"><img src="assets/button-vault.svg" width="248" alt="Open the vault"></a>
+<a href="https://www.instagram.com/p/DfufA7xiH0l/"><img src="assets/button-post.svg" width="248" alt="Official competition post"></a>
+
+<img src="assets/advancement.svg" width="340" alt="Advancement made! The portal is open">
 
 </div>
 
----
+<img src="assets/divider-grass.svg" width="100%" alt="">
 
 ## 🌍 Welcome, explorer
 
@@ -19,7 +23,7 @@ Travel from a forgotten stronghold library to a mysterious fourth dimension. Eac
 
 <div align="center">
 
-<img src="assets/echo-portal.gif" width="200" alt="Animated glowing Echo portal">
+<img src="assets/echo-portal.svg" width="260" alt="Glowing Echo portal with a swirling doorway">
 
 **The portal is open. Choose your next quest.**
 
@@ -27,16 +31,20 @@ Travel from a forgotten stronghold library to a mysterious fourth dimension. Eac
 
 ## 🧭 Challenge select
 
-| Quest | Category | Difficulty | Play |
-|:---|:---|:---|:---|
-| 📖 [Steve's Lost Book](challenges/steves-lost-book/) | Encoding | Easy | Offline |
-| 🟣 [The Fourth Portal](challenges/the-fourth-portal/) | Logic / Forensics | — | Online vault |
+<div align="center">
+
+<a href="challenges/steves-lost-book/"><img src="assets/quest-steves-lost-book.svg" width="400" alt="Steve's Lost Book. Category: encoding. Difficulty: easy. Play offline."></a>
+<a href="challenges/the-fourth-portal/"><img src="assets/quest-the-fourth-portal.svg" width="400" alt="The Fourth Portal. Category: logic and forensics. Play in the online vault."></a>
+
+</div>
 
 > **About The Fourth Portal:** This challenge is a reconstruction inspired by the original description. The original files were unavailable, so the puzzles are newly designed.
 
+<img src="assets/divider-nether.svg" width="100%" alt="">
+
 ## 🎮 Getting started
 
-1. Pick a challenge from the table.
+1. Pick a challenge card above.
 2. Read its description and explore the files in its folder.
 3. Follow the challenge's flag format and instructions.
 4. For The Fourth Portal, submit the four recovered pieces to the [web vault](https://tvxctf-fourth-portal-vault.abo-shoq-0090.chatgpt.site).
@@ -48,9 +56,11 @@ Travel from a forgotten stronghold library to a mysterious fourth dimension. Eac
 
 Organizer solutions are kept separately to preserve the experience for players.
 
----
+<img src="assets/divider-end.svg" width="100%" alt="">
 
 <div align="center">
+
+<img src="assets/creeper.svg" width="112" alt="Creeper about to go off">
 
 **TVXCTF 2026** · Built for curious explorers
 
