@@ -1,0 +1,10 @@
+NETHER BEACON — recovered field notes
+slot | word  | seal
+1    | ASH   | 8
+1    | LAVA  | 3
+2    | SOUL  | 7
+2    | BLAZE | 8
+3    | HEAT  | 4
+3    | PIGLIN| 3
+4    | XENON | 2
+4    | NETH  | 6
