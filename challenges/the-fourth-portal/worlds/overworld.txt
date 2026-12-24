@@ -1,0 +1,10 @@
+OVERWORLD BEACON — recovered field notes
+slot | word  | seal
+1    | MOSS  | 6
+1    | BIRCH | 3
+2    | OAK   | 7
+2    | STONE | 9
+3    | SEED  | 3
+3    | GRASS | 9
+4    | SOIL  | 5
+4    | CAVE  | 0
