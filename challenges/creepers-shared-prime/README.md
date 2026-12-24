@@ -3,7 +3,7 @@
 # 💚 Creeper's Shared Prime
 
 **TVXCTF 2026** · Crypto · Medium  
-**Flag format:** `TVXCTF{...}`
+**Flag format:** `TVX{...}`
 
 > A Creeper built two RSA vaults with parts stolen from the same crafting table. The message was encrypted for Vault A. Recover it.
 

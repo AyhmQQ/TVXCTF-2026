@@ -2,7 +2,7 @@
 
 # 🟣 The Fourth Portal
 
-**TVXCTF 2026** · Logic / Forensics · Easy  
+**TVXCTF 2026** · Logic · Easy  
 **Flag format:** `TVX{...}`
 
 > An abandoned portal links the Overworld, the Nether, and the End. Then a fourth world answers: the Echo. Its vault is sealed, and someone has forged beacon readings in each of the old dimensions.

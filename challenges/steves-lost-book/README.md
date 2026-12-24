@@ -3,7 +3,7 @@
 # 📖 Steve's Lost Book
 
 **TVXCTF 2026** · Encoding · Easy  
-**Flag format:** `TVXCTF{...}`
+**Flag format:** `TVX{...}`
 
 > Steve found a page in a stronghold library, but an Enderman encoded its contents before teleporting away. Recover what the page says.
 

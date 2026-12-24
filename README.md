@@ -34,7 +34,7 @@ Travel from a forgotten stronghold library to a mysterious fourth dimension. Eac
 <div align="center">
 
 <a href="challenges/steves-lost-book/"><img src="assets/quest-steves-lost-book.svg" width="400" alt="Steve's Lost Book. Category: encoding. Difficulty: easy. Play offline."></a>
-<a href="challenges/the-fourth-portal/"><img src="assets/quest-the-fourth-portal.svg" width="400" alt="The Fourth Portal. Category: logic and forensics. Difficulty: easy. Play in the online vault."></a>
+<a href="challenges/the-fourth-portal/"><img src="assets/quest-the-fourth-portal.svg" width="400" alt="The Fourth Portal. Category: logic. Difficulty: easy. Play in the online vault."></a>
 <a href="challenges/creepers-shared-prime/"><img src="assets/quest-creepers-shared-prime.svg" width="400" alt="Creeper's Shared Prime. Category: crypto. Difficulty: medium. Play offline."></a>
 
 </div>
