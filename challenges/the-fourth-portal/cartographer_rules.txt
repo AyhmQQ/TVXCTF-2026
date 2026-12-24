@@ -1,0 +1,11 @@
+THE CARTOGRAPHER'S FIELD RULES
+
+Every old-world beacon has four slots. Two readings were recorded for each slot; exactly one is authentic.
+
+To check a reading, assign A=1, B=2, ..., Z=26. Add the values of all the letters in its word. An authentic reading's seal is the remainder when that sum is divided by 10. An impostor's seal is wrong.
+
+For each slot, take the FIRST letter of its authentic word. Read the four slots in numerical order to recover that world's four-letter piece.
+
+Example: OAK has value 15+1+11=27, so its correct seal is 7. OAK | 4 would be a forgery.
+
+The Echo has no beacons. The book on its lectern tells you how to find its piece.
