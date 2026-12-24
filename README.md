@@ -34,11 +34,12 @@ Travel from a forgotten stronghold library to a mysterious fourth dimension. Eac
 <div align="center">
 
 <a href="challenges/steves-lost-book/"><img src="assets/quest-steves-lost-book.svg" width="400" alt="Steve's Lost Book. Category: encoding. Difficulty: easy. Play offline."></a>
-<a href="challenges/the-fourth-portal/"><img src="assets/quest-the-fourth-portal.svg" width="400" alt="The Fourth Portal. Category: logic and forensics. Play in the online vault."></a>
+<a href="challenges/the-fourth-portal/"><img src="assets/quest-the-fourth-portal.svg" width="400" alt="The Fourth Portal. Category: logic and forensics. Difficulty: easy. Play in the online vault."></a>
+<a href="challenges/creepers-shared-prime/"><img src="assets/quest-creepers-shared-prime.svg" width="400" alt="Creeper's Shared Prime. Category: crypto. Difficulty: medium. Play offline."></a>
 
 </div>
 
-> **About The Fourth Portal:** This challenge is a reconstruction inspired by the original description. The original files were unavailable, so the puzzles are newly designed.
+> **About The Fourth Portal and Creeper's Shared Prime:** These challenges are reconstructions inspired by the original descriptions. The original files were unavailable, so the puzzles are newly designed.
 
 <img src="assets/divider-nether.svg" width="100%" alt="">
 
@@ -53,6 +54,7 @@ Travel from a forgotten stronghold library to a mysterious fourth dimension. Eac
 
 - `challenges/steves-lost-book/` — a page recovered from a stronghold library.
 - `challenges/the-fourth-portal/` — beacon records, the cartographer's notes, and the Echo's lectern.
+- `challenges/creepers-shared-prime/` — public records from the Creeper's two RSA vaults.
 
 Organizer solutions are kept separately to preserve the experience for players.
 
